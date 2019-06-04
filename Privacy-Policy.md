@@ -1,6 +1,11 @@
 # ReiwaPuzzle Privacy Policy
 
-In this service, personal information will not be collected except for anonymous information for data analytics described below.
+In this service, personal information will not be collected except for anonymous information for rankings and data analytics described below.
+
+## Rankings
+
+We send the high score of the user and the name set on the setting screen, and display the top people in the app as a ranking function.  
+The name can be set by the user to any character, but you must not contain personally identifiable information in it.
 
 ## Data Analytics
 
@@ -23,7 +28,12 @@ https://github.com/shuuuuun/reiwa-puzzle
 
 # ReiwaPuzzle プライバシーポリシー
 
-本サービスでは、以下に記載するデータ解析のための匿名情報を除き、個人情報を収集いたしません。
+本サービスでは、以下に記載するランキング機能・データ解析のための匿名情報を除き、個人情報を収集いたしません。
+
+## ランキング機能
+
+ユーザーのハイスコアと設定画面で設定された名前を送信し、ランキング機能として上位者をアプリ内に表示します。  
+名前にはユーザーが任意の文字を設定できますが、個人を特定できる情報は含まないでください。
 
 ## データ解析
 
